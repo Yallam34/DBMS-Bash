@@ -12,6 +12,7 @@ source "$SCRIPT_DIR/lib/helpers.sh"
 source "$SCRIPT_DIR/src/db/create_db.sh"
 source "$SCRIPT_DIR/src/db/list_dbs.sh"
 source "$SCRIPT_DIR/src/db/drop_db.sh"
+source "$SCRIPT_DIR/src/db/connect_db.sh"
 
 msg_ok "Welcome to Bash DBMS"
 
@@ -36,7 +37,7 @@ do
             list_databases
             ;;
         3)
-            drop_database
+            connect_database
             ;;
         4)
             drop_database
