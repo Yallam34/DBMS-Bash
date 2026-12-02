@@ -14,6 +14,6 @@ connect_database()
         return 1
     fi
 
-    CURRENT_DB="$db_name"
-    msg_ok "Connected to database '$CURRENT_DB' successfully!"
+    CURRENT_DB="$DB_ROOT/$db_name"
+msg_ok "Connected to database '$db_name' successfully!"
 }

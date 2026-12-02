@@ -15,12 +15,12 @@ valid_name() {
     fi
 }
 table_exists(){
-	local table_name="$1"
-	local table_path="databases/$CURRENT_DB/$table_name"
-	
-	if [[ -d "$table_path" ]]; then
-		return 0
-	else
-		return 1
-	fi
+    local table_name="$1"
+    local table_path="$CURRENT_DB/$table_name"
+
+    if [[ -f "$table_path" ]]; then
+        return 0
+    else
+        return 1
+    fi
 }

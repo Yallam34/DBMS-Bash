@@ -16,7 +16,7 @@ create_database()
 
     if mkdir "$DB_ROOT/$db_name"; then
         msg_ok "Database created successfully!"
-        CURRENT_DB="$db_name"
+        CURRENT_DB="$DB_ROOT/$db_name"
     else
         msg_err "Failed to create database!"
         return 1
