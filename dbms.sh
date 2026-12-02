@@ -13,6 +13,7 @@ source "$SCRIPT_DIR/src/db/create_db.sh"
 source "$SCRIPT_DIR/src/db/list_dbs.sh"
 source "$SCRIPT_DIR/src/db/drop_db.sh"
 source "$SCRIPT_DIR/src/db/connect_db.sh"
+source "$SCRIPT_DIR/db_menu.sh"
 
 msg_ok "Welcome to Bash DBMS"
 
@@ -31,24 +32,36 @@ do
 
     case $choice in
         1)
-            create_database
+            if create_database; then
+                read -p "Do you want to manage this database now? (y/n): " answer
+
+                if [[ "$answer" == "y" ]]; then
+                    database_menu
+                fi
+            fi
             ;;
+
         2)
             list_databases
             ;;
+
         3)
-            connect_database
+            if connect_database; then
+                database_menu
+            fi
             ;;
+
         4)
             drop_database
             ;;
+
         5)
             echo "Goodbye!"
             break
             ;;
+
         *)
             echo "Invalid choice!"
             ;;
     esac
 done
-
