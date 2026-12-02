@@ -16,7 +16,7 @@ database_menu()
 
         case $choice in
             1)
-                echo "Create Table selected"
+                create_table 
                 ;;
             2)
                 echo "List Tables selected"

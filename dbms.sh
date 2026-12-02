@@ -1,3 +1,4 @@
+
 #!/usr/bin/bash
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -9,10 +10,12 @@ mkdir -p "$DB_ROOT"
 CURRENT_DB=""
 
 source "$SCRIPT_DIR/lib/helpers.sh"
+source "$SCRIPT_DIR/lib/validators.sh"
 source "$SCRIPT_DIR/src/db/create_db.sh"
 source "$SCRIPT_DIR/src/db/list_dbs.sh"
 source "$SCRIPT_DIR/src/db/drop_db.sh"
 source "$SCRIPT_DIR/src/db/connect_db.sh"
+source "$SCRIPT_DIR/src/table/create_table.sh"
 source "$SCRIPT_DIR/db_menu.sh"
 
 msg_ok "Welcome to Bash DBMS"
@@ -65,3 +68,4 @@ do
             ;;
     esac
 done
+
