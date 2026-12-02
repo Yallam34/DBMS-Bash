@@ -10,6 +10,7 @@ CURRENT_DB=""
 
 source "$SCRIPT_DIR/lib/helpers.sh"
 source "$SCRIPT_DIR/src/db/create_db.sh"
+source "$SCRIPT_DIR/src/db/list_dbs.sh"
 
 msg_ok "Welcome to Bash DBMS"
 
@@ -31,7 +32,7 @@ do
             create_database
             ;;
         2)
-            echo "List Databases selected"
+            list_databases
             ;;
         3)
             echo "Connect To Database selected"
