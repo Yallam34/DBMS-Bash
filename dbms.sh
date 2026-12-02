@@ -9,6 +9,7 @@ mkdir -p "$DB_ROOT"
 CURRENT_DB=""
 
 source "$SCRIPT_DIR/lib/helpers.sh"
+source "$SCRIPT_DIR/src/db/create_db.sh"
 
 msg_ok "Welcome to Bash DBMS"
 
@@ -27,7 +28,7 @@ do
 
     case $choice in
         1)
-            echo "Create Database selected"
+            create_database
             ;;
         2)
             echo "List Databases selected"
