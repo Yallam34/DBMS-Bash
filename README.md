@@ -1,6 +1,5 @@
 # Bash DBMS
 | Root folder      | `SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"`, `DB_ROOT="$SCRIPT_DIR/databases"`                       |
-| ---------------- | --------------------------------------------------------------------------------------------------------------------- |
 | Shared variables | `DB_ROOT`, `CURRENT_DB` (the path of the connected DB)                                                                |
 | Delimiter        | `:` (rejected in user input)                                                                                          |
 | Data file        | `databases/<db>/<table>`, one row per line: `1:Ahmed:22`                                                              |
