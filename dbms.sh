@@ -11,6 +11,7 @@ CURRENT_DB=""
 source "$SCRIPT_DIR/lib/helpers.sh"
 source "$SCRIPT_DIR/src/db/create_db.sh"
 source "$SCRIPT_DIR/src/db/list_dbs.sh"
+source "$SCRIPT_DIR/src/db/drop_db.sh"
 
 msg_ok "Welcome to Bash DBMS"
 
@@ -35,10 +36,10 @@ do
             list_databases
             ;;
         3)
-            echo "Connect To Database selected"
+            drop_database
             ;;
         4)
-            echo "Drop Database selected"
+            drop_database
             ;;
         5)
             echo "Goodbye!"
