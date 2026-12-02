@@ -8,15 +8,43 @@ mkdir -p "$DB_ROOT"
 
 CURRENT_DB=""
 
-echo "Database Root: $DB_ROOT"
-echo "Current Database: $CURRENT_DB"
-
 source "$SCRIPT_DIR/lib/helpers.sh"
 
 msg_ok "Welcome to Bash DBMS"
 
 while true
 do
-    echo "Bash DBMS is running"
-    break
+    echo "========== Bash DBMS =========="
+    echo "1. Create Database"
+    echo "2. List Databases"
+    echo "3. Connect To Database"
+    echo "4. Drop Database"
+    echo "5. Exit"
+
+    read -p "Enter your choice: " choice
+
+    echo "You selected: $choice"
+
+    case $choice in
+        1)
+            echo "Create Database selected"
+            ;;
+        2)
+            echo "List Databases selected"
+            ;;
+        3)
+            echo "Connect To Database selected"
+            ;;
+        4)
+            echo "Drop Database selected"
+            ;;
+        5)
+            echo "Goodbye!"
+            break
+            ;;
+        *)
+            echo "Invalid choice!"
+            ;;
+    esac
 done
+
