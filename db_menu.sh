@@ -19,10 +19,10 @@ database_menu()
                 create_table 
                 ;;
             2)
-                echo "List Tables selected"
+                list_tables
                 ;;
             3)
-                echo "Drop Table selected"
+                drop_table
                 ;;
             4)
                 echo "Insert Into Table selected"
