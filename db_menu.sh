@@ -28,7 +28,7 @@ database_menu()
                 insert_row
                 ;;
             5)
-                echo "Select From Table selected"
+                select_rows
                 ;;
             6)
                 echo "Delete From Table selected"
