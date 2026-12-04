@@ -25,7 +25,7 @@ database_menu()
                 drop_table
                 ;;
             4)
-                echo "Insert Into Table selected"
+                insert_row
                 ;;
             5)
                 echo "Select From Table selected"

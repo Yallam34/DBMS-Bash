@@ -18,6 +18,7 @@ source "$SCRIPT_DIR/src/db/connect_db.sh"
 source "$SCRIPT_DIR/src/table/create_table.sh"
 source "$SCRIPT_DIR/src/table/list_tables.sh"
 source "$SCRIPT_DIR/src/table/drop_table.sh"
+source "$SCRIPT_DIR/src/table/insert.sh"
 source "$SCRIPT_DIR/db_menu.sh"
 
 msg_ok "Welcome to Bash DBMS"
