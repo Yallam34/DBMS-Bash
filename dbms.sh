@@ -17,6 +17,7 @@ source "$SCRIPT_DIR/src/db/drop_db.sh"
 source "$SCRIPT_DIR/src/db/connect_db.sh"
 source "$SCRIPT_DIR/src/table/create_table.sh"
 source "$SCRIPT_DIR/db_menu.sh"
+source "$SCRIPT_DIR/src/table/select.sh"
 
 msg_ok "Welcome to Bash DBMS"
 
