@@ -34,7 +34,7 @@ insert_row(){
         local value
         read -p "Enter $col_name ($col_type): " value
 
-        if ! valid_value "$col_type" "$value"; then
+        if ! valid_type "$col_type" "$value"; then
             msg_err "Invalid value for column '$col_name'!"
             return 1
         fi
