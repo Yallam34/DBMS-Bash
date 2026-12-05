@@ -34,7 +34,7 @@ database_menu()
                 echo "Delete From Table selected"
                 ;;
             7)
-                echo "Update Table selected"
+                update_table
                 ;;
             8)
                 break
