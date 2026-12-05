@@ -7,7 +7,12 @@ update_table()
     # 1. choose and check the table
     read -p "Enter table name: " table_name
 
-    if ! valid_name "$table_name" || ! table_exists "$table_name"; then
+    if ! valid_name "$table_name"; then
+        msg_err "Invalid table name!"
+        return 1
+    fi
+
+    if ! table_exists "$table_name"; then
         msg_err "Table does not exist!"
         return 1
     fi
