@@ -31,7 +31,7 @@ database_menu()
                 select_rows
                 ;;
             6)
-                echo "Delete From Table selected"
+                delete_from_table
                 ;;
             7)
                 update_table
