@@ -12,7 +12,7 @@ database_menu()
         echo "7. Update Table"
         echo "8. Back To Main Menu"
 
-        read -p "Enter your choice: " choice
+        read -r -p "Enter your choice: " choice || { echo; break; }
 
         case $choice in
             1)

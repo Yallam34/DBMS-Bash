@@ -1,4 +1,3 @@
-
 #!/usr/bin/bash
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -35,7 +34,7 @@ do
     echo "4. Drop Database"
     echo "5. Exit"
 
-    read -p "Enter your choice: " choice
+    read -r -p "Enter your choice: " choice || { echo; echo "Goodbye!"; break; }
 
     echo "You selected: $choice"
 
