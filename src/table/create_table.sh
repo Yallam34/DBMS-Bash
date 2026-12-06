@@ -43,7 +43,7 @@ create_table()
 
     read -p "Enter Primary Key type (int/str): " pk_type
 
-    if ! valid_type "$pk_type"; then
+    if ! is_type_name "$pk_type"; then
         msg_err "Invalid Primary Key type!"
         return 1
     fi
@@ -69,7 +69,7 @@ create_table()
 
         read -p "Enter type for $col_name (int/str): " col_type
 
-        if ! valid_type "$col_type"; then
+        if ! is_type_name "$col_type"; then
             msg_err "Invalid column type!"
             return 1
         fi

@@ -67,3 +67,8 @@ pk_exists() {
     pk=$(get_pk_field "$table") || return 1
     awk -F: -v f="$pk" -v v="$value" '$f == v { found = 1 } END { exit !found }' "$CURRENT_DB/$table"
 }
+
+# is_type_name <type>  -> return 0 if it is a supported column type
+is_type_name() {
+    [[ $1 == int || $1 == str ]]
+}
