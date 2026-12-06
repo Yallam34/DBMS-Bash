@@ -82,6 +82,10 @@ assert_true  "str accepts spaces"   valid_type str "Ahmed Ali"
 assert_false "str rejects empty"    valid_type str ""
 assert_false "str rejects colon"    valid_type str "a:b"
 assert_false "unknown type rejected" valid_type float 1
+assert_true  "is_type_name accepts int"   is_type_name int
+assert_true  "is_type_name accepts str"   is_type_name str
+assert_false "is_type_name rejects float" is_type_name float
+assert_false "is_type_name rejects empty" is_type_name ""
 
 # =====================================================================
 section "validators: metadata readers"
